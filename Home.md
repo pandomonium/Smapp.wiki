@@ -2,4 +2,4 @@ Welcome to the Smapp wiki!
 
 [Functional Requirements Document](https://github.com/pandomonium/Smapp/wiki/Functional-Requirements)
 
-[Use-Case Diagram](https://github.com/pandomonium/Smapp/wiki/Use-Case-Diagram)
+[Smapp Use-Case Diagram](https://raw.githubusercontent.com/pandomonium/Smapp/main/pics/Smapp-Use-Case.png)
